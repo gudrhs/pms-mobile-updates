@@ -1,9 +1,9 @@
 {
-  "versionCode": 96,
-  "versionName": "2.36.0",
+  "versionCode": 97,
+  "versionName": "2.37.0",
   "packageName": "com.sanhait.pmsmobile",
   "channel": "internal-test",
   "apkUrl": "https://raw.githubusercontent.com/gudrhs/pms-mobile-updates/main/PMS-Mobile-debug.apk",
-  "sha256": "9728c885f17c5a63b76613d48e0474077d06e9346454f21b5f10810e2f3e3bbe",
-  "notes": "- 보안 강화: 업데이트 파일을 다른 앱이 볼 수 없는 앱 안쪽 저장소에 받고, 설치 직전에 한 번 더 확인\n- 내부 계산 보완"
+  "sha256": "e060e40de2501e8819c0b611f91f50c7c571284a5be3d79e18a9ade324de3758",
+  "notes": "- 내부 계산 보완"
 }
