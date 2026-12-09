@@ -1,9 +1,9 @@
 {
-  "versionCode": 95,
-  "versionName": "2.35.0",
+  "versionCode": 96,
+  "versionName": "2.36.0",
   "packageName": "com.sanhait.pmsmobile",
   "channel": "internal-test",
   "apkUrl": "https://raw.githubusercontent.com/gudrhs/pms-mobile-updates/main/PMS-Mobile-debug.apk",
-  "sha256": "cdf2c1fca8532a9cb0e0b31c0d84aef9b81b0b1f3a2712944dae60550a225ed2",
-  "notes": "- 날짜 고르기: 12월→1월, 말일→1일로 돌리면 연도·달도 같이 넘어감 (12월에 내년 1월 날짜 고르기 쉽게)\n- 조회 날짜 빠른 버튼에 '다음 달' 추가\n- 이벤트 오더 목록: 해가 바뀌는 곳에 연도(2027년) 표시\n- 글자 대비·숫자 줄맞춤·작은 버튼 크기 다듬기"
+  "sha256": "9728c885f17c5a63b76613d48e0474077d06e9346454f21b5f10810e2f3e3bbe",
+  "notes": "- 보안 강화: 업데이트 파일을 다른 앱이 볼 수 없는 앱 안쪽 저장소에 받고, 설치 직전에 한 번 더 확인\n- 내부 계산 보완"
 }
