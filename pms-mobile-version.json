@@ -1,9 +1,9 @@
 {
-  "versionCode": 97,
-  "versionName": "2.37.0",
+  "versionCode": 98,
+  "versionName": "2.38.0",
   "packageName": "com.sanhait.pmsmobile",
   "channel": "internal-test",
   "apkUrl": "https://raw.githubusercontent.com/gudrhs/pms-mobile-updates/main/PMS-Mobile-debug.apk",
-  "sha256": "e060e40de2501e8819c0b611f91f50c7c571284a5be3d79e18a9ade324de3758",
-  "notes": "- 내부 계산 보완"
+  "sha256": "66b96193fcd95d9382f0e4f0c0d090fc42de78a33e0284dd3a202381b41db754",
+  "notes": "- 이벤트 오더: 전날 체크인·다음 날 조식/체크아웃이 있는 행사가 그날 목록과 부서별 할 일에 나옴\n- 이벤트 오더: 레이아웃에 테이블 수와 테이블당 좌석 표시\n- 이벤트 오더 읽기 보완 (빠지던 식음료 칸·일정표 줄 등)"
 }
