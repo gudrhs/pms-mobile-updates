@@ -1,9 +1,9 @@
 {
-  "versionCode": 99,
-  "versionName": "2.39.0",
+  "versionCode": 101,
+  "versionName": "2.40.0",
   "packageName": "com.sanhait.pmsmobile",
   "channel": "internal-test",
   "apkUrl": "https://raw.githubusercontent.com/gudrhs/pms-mobile-updates/main/PMS-Mobile-debug.apk",
-  "sha256": "41da7096dcc7af9d919c566d6485295844593299141dd8e03744de4c8514a961",
-  "notes": "- 내부 계산 보완"
+  "sha256": "a0a0533c71c9c77f15b8bb60465565df4dbf4fbb02f36fb4f5d575f113234ef5",
+  "notes": "- 홈·보고서: 날이 바뀌면 새 날짜로 바뀌고, 조회에 실패하면 어느 날짜 숫자인지 알려 줌\n- 저장·변경 단추: 누르면 무엇이 바뀌는지 확인창이 먼저 나옴\n- 피렌체 식수: 같은 단체를 두 번 더하던 것을 줄이고, 인원이 안 적힌 식사는 '확인'으로 표시\n- 이벤트 오더: 빠지던 요청·연회 세팅이 나오고, 검색과 뒤로 가기가 편해짐"
 }
