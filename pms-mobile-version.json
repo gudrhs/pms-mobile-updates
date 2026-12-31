@@ -1,9 +1,9 @@
 {
-  "versionCode": 102,
-  "versionName": "2.41.0",
+  "versionCode": 103,
+  "versionName": "2.41.1",
   "packageName": "com.sanhait.pmsmobile",
   "channel": "internal-test",
   "apkUrl": "https://raw.githubusercontent.com/gudrhs/pms-mobile-updates/main/PMS-Mobile-debug.apk",
-  "sha256": "2873016734df371f11e42b874f73722b247fba652f73790a5ba67ef127e5963f",
+  "sha256": "b2ad4d141e84cb6db37a9a4fbc67b332b969d6ca65d027be0745825acecee6a9",
   "notes": "- 내부 계산 보완"
 }
